@@ -43,6 +43,9 @@ backend/data/processed/*
 !backend/data/processed/flood_predictions.geojson
 !backend/data/processed/flood_model_dataset.csv
 !backend/data/processed/dataset_metadata.json
+!backend/data/processed/flood_model_train.csv
+!backend/data/processed/flood_model_validation.csv
+!backend/data/processed/flood_model_test.csv
 
 # Allow tracked model metadata & compact artifacts; ignore huge checkpoints
 backend/notebooks/.ipynb_checkpoints/

@@ -5,7 +5,8 @@
   "available_models": [
     "Logistic Regression",
     "Random Forest",
-    "Gradient Boosting"
+    "Gradient Boosting",
+    "XGBoost"
   ],
   "best_model_file": "best_model.joblib",
   "preprocessing_pipeline_file": "preprocessing_pipeline.joblib",
@@ -23,40 +24,46 @@
     "river_distance",
     "land_cover"
   ],
-  "training_date_utc": "2026-12-20T07:35:47.691928+00:00",
+  "training_date_utc": "2026-12-20T13:11:14.536339+00:00",
   "dataset_source": "flood_model_dataset.csv",
   "dataset_provenance": {
-    "sentinel1_sar_rtc": 639
+    "sentinel1_sar_rtc": 5817
   },
-  "training_record_count": 639,
+  "training_record_count": 5817,
   "split_strategy": "event_grouped_spatial_holdout",
   "split_counts": {
-    "train": 355,
-    "validation": 107,
-    "test": 177
+    "train": 3453,
+    "validation": 1080,
+    "test": 1284
   },
   "split_events": {
     "train": [
       "SAR-IN-AS-2020-07",
       "SAR-IN-AS-2022-06",
       "SAR-IN-BR-2020-07",
+      "SAR-IN-KA-2023-07",
+      "SAR-IN-KL-2018-08",
       "SAR-IN-MH-2021-07",
-      "SAR-IN-OD-2022-08",
-      "SAR-IN-PB-2023-07"
+      "SAR-IN-OD-2021-09",
+      "SAR-IN-PB-2023-07",
+      "SAR-IN-TG-2022-07",
+      "SAR-IN-TN-2021-11"
     ],
     "validation": [
-      "SAR-IN-GJ-2023-07",
+      "SAR-IN-MH-2023-07",
+      "SAR-IN-OD-2022-08",
       "SAR-IN-WB-2021-09"
     ],
     "test": [
+      "SAR-IN-AP-2022-07",
       "SAR-IN-AP-2024-09",
-      "SAR-IN-KL-2018-08",
+      "SAR-IN-GJ-2023-07",
       "SAR-IN-UP-2022-10"
     ]
   },
   "class_distribution": {
-    "flood_1": 254,
-    "non_flood_0": 385
+    "flood_1": 2418,
+    "non_flood_0": 3399
   },
   "geographic_scope": "Asia, including India",
   "geographic_scope_india_states": [
@@ -64,166 +71,213 @@
     "Assam",
     "Bihar",
     "Gujarat",
+    "Karnataka",
     "Kerala",
     "Maharashtra",
     "Odisha",
     "Punjab",
+    "Tamil Nadu",
+    "Telangana",
     "Uttar Pradesh",
     "West Bengal"
   ],
   "geographic_scope_validated": true,
   "metrics": {
     "Logistic Regression": {
-      "accuracy": 0.6554,
-      "precision": 0.6279,
-      "recall": 0.375,
-      "f1": 0.4696,
-      "f1_score": 0.4696,
-      "roc_auc": 0.6988,
-      "pr_auc": 0.6159,
-      "fpr": 0.1524,
-      "fnr": 0.625,
+      "accuracy": 0.6425,
+      "precision": 0.5541,
+      "recall": 0.2645,
+      "f1": 0.358,
+      "f1_score": 0.358,
+      "roc_auc": 0.7476,
+      "pr_auc": 0.554,
+      "fpr": 0.1288,
+      "fnr": 0.7355,
       "confusion_matrix": {
-        "tn": 89,
-        "fp": 16,
-        "fn": 45,
-        "tp": 27
+        "tn": 697,
+        "fp": 103,
+        "fn": 356,
+        "tp": 128
       },
       "support": {
-        "negative": 105,
-        "positive": 72,
-        "total": 177
+        "negative": 800,
+        "positive": 484,
+        "total": 1284
       }
     },
     "Random Forest": {
-      "accuracy": 0.6949,
-      "precision": 1.0,
-      "recall": 0.25,
-      "f1": 0.4,
-      "f1_score": 0.4,
-      "roc_auc": 0.7722,
-      "pr_auc": 0.7377,
-      "fpr": 0.0,
-      "fnr": 0.75,
+      "accuracy": 0.6534,
+      "precision": 0.7191,
+      "recall": 0.1322,
+      "f1": 0.2234,
+      "f1_score": 0.2234,
+      "roc_auc": 0.8325,
+      "pr_auc": 0.6809,
+      "fpr": 0.0312,
+      "fnr": 0.8678,
       "confusion_matrix": {
-        "tn": 105,
-        "fp": 0,
-        "fn": 54,
-        "tp": 18
+        "tn": 775,
+        "fp": 25,
+        "fn": 420,
+        "tp": 64
       },
       "support": {
-        "negative": 105,
-        "positive": 72,
-        "total": 177
+        "negative": 800,
+        "positive": 484,
+        "total": 1284
       }
     },
     "Gradient Boosting": {
-      "accuracy": 0.5989,
-      "precision": 0.5455,
-      "recall": 0.0833,
-      "f1": 0.1446,
-      "f1_score": 0.1446,
-      "roc_auc": 0.6327,
-      "pr_auc": 0.5103,
-      "fpr": 0.0476,
-      "fnr": 0.9167,
+      "accuracy": 0.6417,
+      "precision": 0.6364,
+      "recall": 0.1157,
+      "f1": 0.1958,
+      "f1_score": 0.1958,
+      "roc_auc": 0.8054,
+      "pr_auc": 0.6304,
+      "fpr": 0.04,
+      "fnr": 0.8843,
       "confusion_matrix": {
-        "tn": 100,
-        "fp": 5,
-        "fn": 66,
-        "tp": 6
+        "tn": 768,
+        "fp": 32,
+        "fn": 428,
+        "tp": 56
       },
       "support": {
-        "negative": 105,
-        "positive": 72,
-        "total": 177
+        "negative": 800,
+        "positive": 484,
+        "total": 1284
+      }
+    },
+    "XGBoost": {
+      "accuracy": 0.6301,
+      "precision": 0.5818,
+      "recall": 0.0661,
+      "f1": 0.1187,
+      "f1_score": 0.1187,
+      "roc_auc": 0.8169,
+      "pr_auc": 0.623,
+      "fpr": 0.0288,
+      "fnr": 0.9339,
+      "confusion_matrix": {
+        "tn": 777,
+        "fp": 23,
+        "fn": 452,
+        "tp": 32
+      },
+      "support": {
+        "negative": 800,
+        "positive": 484,
+        "total": 1284
       }
     }
   },
   "validation_metrics": {
     "Logistic Regression": {
-      "accuracy": 0.7987,
-      "precision": 0.6802,
-      "recall": 0.9231,
-      "f1": 0.7832,
-      "f1_score": 0.7832,
-      "roc_auc": 0.8772,
-      "pr_auc": 0.7936,
-      "fpr": 0.2821,
-      "fnr": 0.0769,
+      "accuracy": 0.7871,
+      "precision": 0.6867,
+      "recall": 0.9214,
+      "f1": 0.7869,
+      "f1_score": 0.7869,
+      "roc_auc": 0.885,
+      "pr_auc": 0.8369,
+      "fpr": 0.3128,
+      "fnr": 0.0786,
       "confusion_matrix": {
-        "tn": 201,
-        "fp": 79,
-        "fn": 14,
-        "tp": 168
+        "tn": 1786,
+        "fp": 813,
+        "fn": 152,
+        "tp": 1782
       },
       "support": {
-        "negative": 280,
-        "positive": 182,
-        "total": 462
+        "negative": 2599,
+        "positive": 1934,
+        "total": 4533
       }
     },
     "Random Forest": {
-      "accuracy": 0.7273,
-      "precision": 0.6647,
-      "recall": 0.6209,
-      "f1": 0.642,
-      "f1_score": 0.642,
-      "roc_auc": 0.8298,
-      "pr_auc": 0.7175,
-      "fpr": 0.2036,
-      "fnr": 0.3791,
+      "accuracy": 0.7917,
+      "precision": 0.7396,
+      "recall": 0.7901,
+      "f1": 0.764,
+      "f1_score": 0.764,
+      "roc_auc": 0.8747,
+      "pr_auc": 0.8067,
+      "fpr": 0.207,
+      "fnr": 0.2099,
       "confusion_matrix": {
-        "tn": 223,
-        "fp": 57,
-        "fn": 69,
-        "tp": 113
+        "tn": 2061,
+        "fp": 538,
+        "fn": 406,
+        "tp": 1528
       },
       "support": {
-        "negative": 280,
-        "positive": 182,
-        "total": 462
+        "negative": 2599,
+        "positive": 1934,
+        "total": 4533
       }
     },
     "Gradient Boosting": {
-      "accuracy": 0.7489,
-      "precision": 0.7357,
-      "recall": 0.5659,
-      "f1": 0.6398,
-      "f1_score": 0.6398,
-      "roc_auc": 0.8242,
-      "pr_auc": 0.7296,
-      "fpr": 0.1321,
-      "fnr": 0.4341,
+      "accuracy": 0.7913,
+      "precision": 0.7766,
+      "recall": 0.7172,
+      "f1": 0.7457,
+      "f1_score": 0.7457,
+      "roc_auc": 0.8888,
+      "pr_auc": 0.8269,
+      "fpr": 0.1535,
+      "fnr": 0.2828,
       "confusion_matrix": {
-        "tn": 243,
-        "fp": 37,
-        "fn": 79,
-        "tp": 103
+        "tn": 2200,
+        "fp": 399,
+        "fn": 547,
+        "tp": 1387
       },
       "support": {
-        "negative": 280,
-        "positive": 182,
-        "total": 462
+        "negative": 2599,
+        "positive": 1934,
+        "total": 4533
+      }
+    },
+    "XGBoost": {
+      "accuracy": 0.758,
+      "precision": 0.7644,
+      "recall": 0.6256,
+      "f1": 0.6881,
+      "f1_score": 0.6881,
+      "roc_auc": 0.8754,
+      "pr_auc": 0.8125,
+      "fpr": 0.1435,
+      "fnr": 0.3744,
+      "confusion_matrix": {
+        "tn": 2226,
+        "fp": 373,
+        "fn": 724,
+        "tp": 1210
+      },
+      "support": {
+        "negative": 2599,
+        "positive": 1934,
+        "total": 4533
       }
     }
   },
   "calibrated_risk_thresholds": {
-    "moderate": 0.273,
-    "high": 0.42,
+    "moderate": 0.227,
+    "high": 0.35,
     "very_high": 0.78
   },
   "feature_importance": {
-    "land_cover": 0.6411,
-    "slope": 0.2224,
-    "rainfall": 0.0643,
-    "river_distance": 0.0492,
-    "elevation": 0.023
+    "land_cover": 0.8754,
+    "slope": 0.0813,
+    "river_distance": 0.0233,
+    "rainfall": 0.0102,
+    "elevation": 0.0097
   },
   "limitations": [
     "Labels derived from Sentinel-1 C-band SAR pre/post backscatter change over documented Indian flood events; urban double-bounce and dense forest canopy can cause omission errors.",
     "Rainfall features come from gridded reanalysis (NASA POWER ~55 km / Open-Meteo ERA5 ~10 km), not dense rain-gauge stations.",
     "This classifier estimates flood susceptibility/occurrence probability from environmental inputs; it is not an official government warning or hydrodynamic river-stage forecast.",
-    "Evaluated on 3 held-out flood events (177 samples) using event_grouped_spatial_holdout."
+    "Evaluated on 4 held-out flood events (1284 samples) using event_grouped_spatial_holdout."
   ]
 }

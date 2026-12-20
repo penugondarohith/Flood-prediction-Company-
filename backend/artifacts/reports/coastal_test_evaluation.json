@@ -1,0 +1,78 @@
+{
+  "model_version": "logistic_regression-india-v1-2026-12-20",
+  "selected_model": "Logistic Regression",
+  "split_strategy": "event_grouped_spatial_holdout",
+  "split_counts": {
+    "train": 3453,
+    "validation": 1080,
+    "test": 1284
+  },
+  "final_estimator_fit_records": 4533,
+  "held_out_test_records": 1284,
+  "coastal_test_event_ids": [
+    "SAR-IN-AP-2022-07",
+    "SAR-IN-AP-2024-09",
+    "SAR-IN-GJ-2023-07"
+  ],
+  "coastal_test_records": 1072,
+  "coastal_test_class_distribution": {
+    "0": 600,
+    "1": 472
+  },
+  "coastal_test_metrics_at_probability_threshold_0_5": {
+    "accuracy": 0.6474,
+    "precision": 0.8406,
+    "recall": 0.2458,
+    "f1": 0.3803,
+    "roc_auc": 0.8001,
+    "pr_auc": 0.7283
+  },
+  "per_event_metrics": {
+    "SAR-IN-AP-2022-07": {
+      "records": 400,
+      "labels": {
+        "1": 200,
+        "0": 200
+      },
+      "metrics": {
+        "accuracy": 0.685,
+        "precision": 0.8426,
+        "recall": 0.455,
+        "f1": 0.5909,
+        "roc_auc": 0.8673,
+        "pr_auc": 0.8136
+      }
+    },
+    "SAR-IN-AP-2024-09": {
+      "records": 400,
+      "labels": {
+        "1": 200,
+        "0": 200
+      },
+      "metrics": {
+        "accuracy": 0.5025,
+        "precision": 0.5714,
+        "recall": 0.02,
+        "f1": 0.0386,
+        "roc_auc": 0.8019,
+        "pr_auc": 0.7184
+      }
+    },
+    "SAR-IN-GJ-2023-07": {
+      "records": 272,
+      "labels": {
+        "0": 200,
+        "1": 72
+      },
+      "metrics": {
+        "accuracy": 0.8051,
+        "precision": 0.913,
+        "recall": 0.2917,
+        "f1": 0.4421,
+        "roc_auc": 0.7697,
+        "pr_auc": 0.6609
+      }
+    }
+  },
+  "caveat": "Coastal subset is drawn only from event groups held out by the saved event-grouped test split; it is a retrospective model evaluation, not an operational flood warning validation."
+}
