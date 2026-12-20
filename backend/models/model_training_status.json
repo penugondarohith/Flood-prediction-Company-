@@ -2,7 +2,7 @@
   "training_status": "trained",
   "selected_model": "Logistic Regression",
   "model_version": "logistic_regression-india-v1-2026-12-20",
-  "training_date_utc": "2026-12-20T13:11:14.536339+00:00",
+  "training_date_utc": "2026-12-20T13:59:48.718686+00:00",
   "available_models": [
     "Logistic Regression",
     "Random Forest",

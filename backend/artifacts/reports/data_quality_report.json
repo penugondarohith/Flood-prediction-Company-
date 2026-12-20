@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T13:05:26.535970+00:00",
-  "raw_record_count": 5818,
-  "number_of_records": 5817,
-  "total_observations": 5817,
-  "flood_observations": 2418,
-  "non_flood_observations": 3399,
+  "generated_at": "2026-12-20T13:58:54.794517+00:00",
+  "raw_record_count": 13119,
+  "number_of_records": 13117,
+  "total_observations": 13117,
+  "flood_observations": 4904,
+  "non_flood_observations": 8213,
   "invalid_coordinates_removed": 0,
   "duplicate_records_removed": 0,
-  "incomplete_feature_rows_dropped": 1,
+  "incomplete_feature_rows_dropped": 2,
   "feature_names": [
     "rainfall",
     "elevation",
@@ -18,8 +18,8 @@
   "missing_value_summary": {
     "counts": {
       "rainfall": 0,
-      "elevation": 1,
-      "slope": 1,
+      "elevation": 2,
+      "slope": 2,
       "river_distance": 0,
       "land_cover": 0
     },
@@ -39,51 +39,51 @@
     "land_cover": 100.0
   },
   "source_wise_counts": {
-    "sentinel1_sar_rtc": 5817
+    "sentinel1_sar_rtc": 13117
   },
   "event_wise_counts": {
-    "SAR-IN-AS-2022-06": 400,
-    "SAR-IN-AS-2020-07": 400,
-    "SAR-IN-KL-2018-08": 400,
-    "SAR-IN-BR-2020-07": 400,
-    "SAR-IN-OD-2022-08": 400,
-    "SAR-IN-WB-2021-09": 400,
-    "SAR-IN-AP-2024-09": 400,
-    "SAR-IN-OD-2021-09": 400,
-    "SAR-IN-AP-2022-07": 400,
-    "SAR-IN-TN-2021-11": 346,
-    "SAR-IN-TG-2022-07": 319,
-    "SAR-IN-PB-2023-07": 315,
-    "SAR-IN-MH-2023-07": 280,
-    "SAR-IN-GJ-2023-07": 272,
-    "SAR-IN-KA-2023-07": 267,
-    "SAR-IN-UP-2022-10": 212,
-    "SAR-IN-MH-2021-07": 206
+    "SAR-IN-AS-2022-06": 1000,
+    "SAR-IN-AS-2020-07": 1000,
+    "SAR-IN-KL-2018-08": 1000,
+    "SAR-IN-BR-2020-07": 1000,
+    "SAR-IN-WB-2021-09": 1000,
+    "SAR-IN-AP-2024-09": 1000,
+    "SAR-IN-OD-2021-09": 1000,
+    "SAR-IN-AP-2022-07": 1000,
+    "SAR-IN-OD-2022-08": 786,
+    "SAR-IN-TN-2021-11": 646,
+    "SAR-IN-TG-2022-07": 618,
+    "SAR-IN-PB-2023-07": 615,
+    "SAR-IN-MH-2023-07": 580,
+    "SAR-IN-GJ-2023-07": 572,
+    "SAR-IN-KA-2023-07": 567,
+    "SAR-IN-MH-2021-07": 506,
+    "SAR-IN-UP-2022-10": 227
   },
   "geographic_coverage": {
     "states_count": 13,
     "states": {
-      "Assam": 800,
-      "Odisha": 800,
-      "Andhra Pradesh": 800,
-      "Maharashtra": 486,
-      "Kerala": 400,
-      "Bihar": 400,
-      "West Bengal": 400,
-      "Tamil Nadu": 346,
-      "Telangana": 319,
-      "Punjab": 315,
-      "Gujarat": 272,
-      "Karnataka": 267,
-      "Uttar Pradesh": 212
+      "Assam": 2000,
+      "Andhra Pradesh": 2000,
+      "Odisha": 1786,
+      "Maharashtra": 1086,
+      "Kerala": 1000,
+      "Bihar": 1000,
+      "West Bengal": 1000,
+      "Tamil Nadu": 646,
+      "Telangana": 618,
+      "Punjab": 615,
+      "Gujarat": 572,
+      "Karnataka": 567,
+      "Uttar Pradesh": 227
     },
     "lat_range": [
       9.3508,
-      31.1194
+      31.1281
     ],
     "lon_range": [
       70.2026,
-      93.6445
+      93.6489
     ]
   },
   "date_coverage": [
@@ -95,15 +95,15 @@
   "target_validation": {
     "valid": true,
     "reason": "Verified binary flood labels (1=flood, 0=confirmed non-flood).",
-    "positive_count": 2418,
-    "negative_count": 3399,
-    "total_count": 5817,
-    "positive_ratio": 0.4157,
+    "positive_count": 4904,
+    "negative_count": 8213,
+    "total_count": 13117,
+    "positive_ratio": 0.3739,
     "unverified_negatives": 0
   },
   "data_preparation_status": "ready_for_modeling",
   "warnings": [
-    "Dropped 1 rows with missing required environmental features (no silent imputation)."
+    "Dropped 2 rows with missing required environmental features (no silent imputation)."
   ],
   "dataset_source": "Multi-source verified Sentinel-1 SAR + Copernicus DEM + ESA WorldCover + HydroRIVERS Asia + NASA POWER/ERA5",
   "events_summary": [
@@ -118,8 +118,8 @@
       "flood_pixels": 886,
       "dry_pixels": 31449,
       "estimated_area_sq_km": 26.737,
-      "sampled_positive": 200,
-      "sampled_negative": 200
+      "sampled_positive": 500,
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-AS-2020-07",
@@ -132,8 +132,8 @@
       "flood_pixels": 3455,
       "dry_pixels": 64393,
       "estimated_area_sq_km": 103.901,
-      "sampled_positive": 200,
-      "sampled_negative": 200
+      "sampled_positive": 500,
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-KL-2018-08",
@@ -146,8 +146,8 @@
       "flood_pixels": 614,
       "dry_pixels": 3933,
       "estimated_area_sq_km": 16.733,
-      "sampled_positive": 200,
-      "sampled_negative": 200
+      "sampled_positive": 500,
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-BR-2020-07",
@@ -160,8 +160,8 @@
       "flood_pixels": 19875,
       "dry_pixels": 40809,
       "estimated_area_sq_km": 600.291,
-      "sampled_positive": 200,
-      "sampled_negative": 200
+      "sampled_positive": 500,
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-TN-2023-12",
@@ -180,8 +180,8 @@
       "flood_pixels": 286,
       "dry_pixels": 57712,
       "estimated_area_sq_km": 12.416,
-      "sampled_positive": 200,
-      "sampled_negative": 200
+      "sampled_positive": 286,
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-WB-2021-09",
@@ -194,8 +194,8 @@
       "flood_pixels": 847,
       "dry_pixels": 31707,
       "estimated_area_sq_km": 31.004,
-      "sampled_positive": 200,
-      "sampled_negative": 200
+      "sampled_positive": 500,
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-MH-2021-07",
@@ -209,7 +209,7 @@
       "dry_pixels": 17203,
       "estimated_area_sq_km": 0.172,
       "sampled_positive": 6,
-      "sampled_negative": 200
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-PB-2023-07",
@@ -223,7 +223,7 @@
       "dry_pixels": 11266,
       "estimated_area_sq_km": 3.789,
       "sampled_positive": 115,
-      "sampled_negative": 200
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-GJ-2023-07",
@@ -237,7 +237,7 @@
       "dry_pixels": 31133,
       "estimated_area_sq_km": 1.993,
       "sampled_positive": 72,
-      "sampled_negative": 200
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-AP-2024-09",
@@ -250,8 +250,8 @@
       "flood_pixels": 4750,
       "dry_pixels": 39623,
       "estimated_area_sq_km": 85.575,
-      "sampled_positive": 200,
-      "sampled_negative": 200
+      "sampled_positive": 500,
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-TG-2022-07",
@@ -265,7 +265,7 @@
       "dry_pixels": 25001,
       "estimated_area_sq_km": 2.204,
       "sampled_positive": 120,
-      "sampled_negative": 200
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-TN-2021-11",
@@ -279,7 +279,7 @@
       "dry_pixels": 26272,
       "estimated_area_sq_km": 1.538,
       "sampled_positive": 146,
-      "sampled_negative": 200
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-OD-2021-09",
@@ -292,8 +292,8 @@
       "flood_pixels": 515,
       "dry_pixels": 31584,
       "estimated_area_sq_km": 7.51,
-      "sampled_positive": 200,
-      "sampled_negative": 200
+      "sampled_positive": 500,
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-MH-2023-07",
@@ -307,7 +307,7 @@
       "dry_pixels": 21301,
       "estimated_area_sq_km": 1.175,
       "sampled_positive": 80,
-      "sampled_negative": 200
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-AP-2022-07",
@@ -320,8 +320,8 @@
       "flood_pixels": 523,
       "dry_pixels": 45950,
       "estimated_area_sq_km": 7.778,
-      "sampled_positive": 200,
-      "sampled_negative": 200
+      "sampled_positive": 500,
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-KA-2023-07",
@@ -335,7 +335,7 @@
       "dry_pixels": 51739,
       "estimated_area_sq_km": 1.015,
       "sampled_positive": 67,
-      "sampled_negative": 200
+      "sampled_negative": 500
     },
     {
       "event_id": "SAR-IN-UP-2022-10",
@@ -349,7 +349,7 @@
       "dry_pixels": 215,
       "estimated_area_sq_km": 0.45,
       "sampled_positive": 12,
-      "sampled_negative": 200
+      "sampled_negative": 215
     }
   ]
 }

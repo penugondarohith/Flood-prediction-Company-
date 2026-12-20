@@ -10,8 +10,8 @@
     "flood_pixels": 886,
     "dry_pixels": 31449,
     "estimated_area_sq_km": 26.737,
-    "sampled_positive": 200,
-    "sampled_negative": 200
+    "sampled_positive": 500,
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-AS-2020-07",
@@ -24,8 +24,8 @@
     "flood_pixels": 3455,
     "dry_pixels": 64393,
     "estimated_area_sq_km": 103.901,
-    "sampled_positive": 200,
-    "sampled_negative": 200
+    "sampled_positive": 500,
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-KL-2018-08",
@@ -38,8 +38,8 @@
     "flood_pixels": 614,
     "dry_pixels": 3933,
     "estimated_area_sq_km": 16.733,
-    "sampled_positive": 200,
-    "sampled_negative": 200
+    "sampled_positive": 500,
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-BR-2020-07",
@@ -52,8 +52,8 @@
     "flood_pixels": 19875,
     "dry_pixels": 40809,
     "estimated_area_sq_km": 600.291,
-    "sampled_positive": 200,
-    "sampled_negative": 200
+    "sampled_positive": 500,
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-TN-2023-12",
@@ -72,8 +72,8 @@
     "flood_pixels": 286,
     "dry_pixels": 57712,
     "estimated_area_sq_km": 12.416,
-    "sampled_positive": 200,
-    "sampled_negative": 200
+    "sampled_positive": 286,
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-WB-2021-09",
@@ -86,8 +86,8 @@
     "flood_pixels": 847,
     "dry_pixels": 31707,
     "estimated_area_sq_km": 31.004,
-    "sampled_positive": 200,
-    "sampled_negative": 200
+    "sampled_positive": 500,
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-MH-2021-07",
@@ -101,7 +101,7 @@
     "dry_pixels": 17203,
     "estimated_area_sq_km": 0.172,
     "sampled_positive": 6,
-    "sampled_negative": 200
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-PB-2023-07",
@@ -115,7 +115,7 @@
     "dry_pixels": 11266,
     "estimated_area_sq_km": 3.789,
     "sampled_positive": 115,
-    "sampled_negative": 200
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-GJ-2023-07",
@@ -129,7 +129,7 @@
     "dry_pixels": 31133,
     "estimated_area_sq_km": 1.993,
     "sampled_positive": 72,
-    "sampled_negative": 200
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-AP-2024-09",
@@ -142,8 +142,8 @@
     "flood_pixels": 4750,
     "dry_pixels": 39623,
     "estimated_area_sq_km": 85.575,
-    "sampled_positive": 200,
-    "sampled_negative": 200
+    "sampled_positive": 500,
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-TG-2022-07",
@@ -157,7 +157,7 @@
     "dry_pixels": 25001,
     "estimated_area_sq_km": 2.204,
     "sampled_positive": 120,
-    "sampled_negative": 200
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-TN-2021-11",
@@ -171,7 +171,7 @@
     "dry_pixels": 26272,
     "estimated_area_sq_km": 1.538,
     "sampled_positive": 146,
-    "sampled_negative": 200
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-OD-2021-09",
@@ -184,8 +184,8 @@
     "flood_pixels": 515,
     "dry_pixels": 31584,
     "estimated_area_sq_km": 7.51,
-    "sampled_positive": 200,
-    "sampled_negative": 200
+    "sampled_positive": 500,
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-MH-2023-07",
@@ -199,7 +199,7 @@
     "dry_pixels": 21301,
     "estimated_area_sq_km": 1.175,
     "sampled_positive": 80,
-    "sampled_negative": 200
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-AP-2022-07",
@@ -212,8 +212,8 @@
     "flood_pixels": 523,
     "dry_pixels": 45950,
     "estimated_area_sq_km": 7.778,
-    "sampled_positive": 200,
-    "sampled_negative": 200
+    "sampled_positive": 500,
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-KA-2023-07",
@@ -227,7 +227,7 @@
     "dry_pixels": 51739,
     "estimated_area_sq_km": 1.015,
     "sampled_positive": 67,
-    "sampled_negative": 200
+    "sampled_negative": 500
   },
   {
     "event_id": "SAR-IN-UP-2022-10",
@@ -241,6 +241,6 @@
     "dry_pixels": 215,
     "estimated_area_sq_km": 0.45,
     "sampled_positive": 12,
-    "sampled_negative": 200
+    "sampled_negative": 215
   }
 ]
